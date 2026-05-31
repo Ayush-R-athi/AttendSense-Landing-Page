@@ -7,7 +7,6 @@
 ### AI-Powered Classroom Attendance — No Roll Call. Ever.
 
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-attendsense.streamlit.app-5865F2?style=for-the-badge)](https://attendsense.streamlit.app/)
-[![Landing Page](https://img.shields.io/badge/🌐_Landing_Page-attendsense.com-000000?style=for-the-badge)](https://attendsense-main.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
